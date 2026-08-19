@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Abbas | Personal Portfolio</title>
+<meta name="description" content="Personal portfolio of Muhammad Abbas - Information Technology and Cyber Security.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#07111f;color:#eef6ff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;width:100%;z-index:10;background:rgba(7,17,31,.94);backdrop-filter:blur(10px);border-bottom:1px solid #19324d}
+.nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:800;color:#42c8ff}
+.links{display:flex;gap:22px}.links a{color:#c9d9e8;font-size:14px}.links a:hover{color:#42c8ff}
+section{max-width:1100px;margin:auto;padding:90px 22px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding-top:120px}
+.hero h1{font-size:clamp(42px,8vw,78px);margin-bottom:12px}
+.hero h1 span{color:#42c8ff}
+.hero h2{font-size:24px;color:#b7cbe0;margin-bottom:18px}
+.hero p{max-width:700px;margin:auto;color:#9fb3c8}
+.btns{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:30px;border:1px solid #42c8ff;color:#42c8ff;font-weight:700}
+.btn.primary{background:#42c8ff;color:#06111d}
+.title{text-align:center;margin-bottom:42px}.title h2{font-size:36px}.title p{color:#8fa7bd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#0c1b2d;border:1px solid #193852;border-radius:16px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#42c8ff}
+.card h3{margin-bottom:9px;color:#42c8ff}.card p,.card li{color:#b4c6d8}
+.tags{display:flex;flex-wrap:wrap;gap:10px}.tag{padding:9px 13px;border-radius:20px;background:#102940;border:1px solid #234967;color:#d7e8f7}
+.timeline{border-left:2px solid #42c8ff;padding-left:24px}.item{margin-bottom:26px}.item h3{color:#42c8ff}.item small{color:#7891a8}
+footer{text-align:center;padding:35px 20px;border-top:1px solid #19324d;color:#8fa7bd}
+@media(max-width:700px){.links{display:none}.hero{text-align:center}.card{padding:20px}}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="nav">
+  <a class="logo" href="#home">MA.</a>
+  <div class="links">
+   <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+   <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<section id="home" class="hero">
+ <div>
+  <p style="color:#42c8ff;font-weight:700">WELCOME TO MY PORTFOLIO</p>
+  <h1>Muhammad <span>Abbas</span></h1>
+  <h2>Information Technology & Cyber Security</h2>
+  <p>I am a technology-focused professional interested in Information Technology, Cyber Security, programming, networking and digital systems.</p>
+  <div class="btns">
+   <a class="btn primary" href="#projects">View My Projects</a>
+   <a class="btn" href="#contact">Contact Me</a>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="title"><h2>About Me</h2><p>Professional profile</p></div>
+ <div class="card">
+  <p>My goal is to utilize my technical skills and provide professional service by applying and improving my knowledge in a challenging and motivating working environment.</p>
+ </div>
+</section>
+
+<section id="education">
+ <div class="title"><h2>Education</h2><p>Academic background from my CV</p></div>
+ <div class="timeline">
+  <div class="item"><h3>BS Information Technology</h3><p>Karakorum International University</p><small>Current Study • 3.6 CGPA</small></div>
+  <div class="item"><h3>BS International Relations</h3><p>Allama Iqbal Open University, Islamabad</p></div>
+  <div class="item"><h3>Bachelor in Arts</h3><p>Allama Iqbal Open University, Islamabad</p><small>3.2 CGPA</small></div>
+  <div class="item"><h3>Intermediate</h3><p>FBISE</p></div>
+  <div class="item"><h3>Matriculation</h3><p>FBISE</p></div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="title"><h2>Skills</h2><p>Technical and professional skills</p></div>
+ <div class="tags">
+  <span class="tag">Cyber Security</span><span class="tag">Ethical Hacking</span><span class="tag">Network Security</span>
+  <span class="tag">Kali Linux</span><span class="tag">Penetration Testing</span><span class="tag">Bug Bounties</span>
+  <span class="tag">C++</span><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span>
+  <span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">MS Word</span>
+  <span class="tag">MS Excel</span><span class="tag">PowerPoint</span><span class="tag">Graphics Designing</span>
+  <span class="tag">Data Entry</span>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="title"><h2>Experience & Training</h2><p>Experience listed in my CV</p></div>
+ <div class="grid">
+  <div class="card"><h3>Lab Assistant</h3><p>Govt Girls Middle School Nilt, Gilgit</p><p style="margin-top:10px">Management of digital lab systems, including server and system protection.</p></div>
+  <div class="card"><h3>Cyber Security</h3><p>NAVTTC</p><p style="margin-top:10px">Network Security, Ethical Hacking (CEH), Kali Linux, Penetration Testing, Bug Bounties and Information Security Awareness.</p></div>
+  <div class="card"><h3>Information Security Awareness</h3><p>Aga Khan University</p><p style="margin-top:10px">Basic self-security, passwords, two-step verification, spam safety and self-safety awareness.</p></div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="title"><h2>Projects</h2><p>Selected projects from my CV</p></div>
+ <div class="grid">
+  <div class="card"><h3>School Management System</h3><p>A management-oriented software project.</p></div>
+  <div class="card"><h3>Hospital Management System</h3><p>A digital management system project.</p></div>
+  <div class="card"><h3>Online Learning Platform (LMS)</h3><p>An online learning platform project.</p></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="title"><h2>Contact Me</h2><p>Let's connect</p></div>
+ <div class="grid">
+  <div class="card"><h3>Email</h3><p><a href="mailto:abbasalay900@gmail.com">abbasalay900@gmail.com</a></p></div>
+  <div class="card"><h3>Phone</h3><p>03554318647</p></div>
+  <div class="card"><h3>Website</h3><p>www.abbastech.com</p></div>
+  <div class="card"><h3>Location</h3><p>Nilt, Tehsil Sikandarabad, Nagar, Gilgit-Baltistan</p></div>
+ </div>
+</section>
+
+<footer>© 2026 Muhammad Abbas • Personal Portfolio</footer>
+</body>
+</html>
